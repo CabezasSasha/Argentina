@@ -1,0 +1,557 @@
+[
+  {
+    "id": 1,
+    "name": "UNIVERSIDAD ABIERTA INTERAMERICANA",
+    "code": "AR-UAI"
+  },
+  {
+    "id": 2,
+    "name": "UNIVERSIDAD ADVENTISTA DEL PLATA",
+    "code": "AR-UAP"
+  },
+  {
+    "id": 3,
+    "name": "UNIVERSIDAD ARGENTINA DE LA EMPRESA",
+    "code": "AR-UADE"
+  },
+  {
+    "id": 4,
+    "name": "UNIVERSIDAD ARGENTINA J. F. KENNEDY",
+    "code": "AR-KENNEDY"
+  },
+  {
+    "id": 5,
+    "name": "UNIVERSIDAD ATLÁNTIDA ARGENTINA",
+    "code": "AR-ATLTND"
+  },
+  {
+    "id": 6,
+    "name": "UNIVERSIDAD AUSTRAL",
+    "code": "AR-AUSTRAL"
+  },
+  {
+    "id": 7,
+    "name": "UNIVERSIDAD AUTONOMA DE ENTRE RIOS",
+    "code": "AR-UADER"
+  },
+  {
+    "id": 8,
+    "name": "UNIVERSIDAD BLAS PASCAL",
+    "code": "AR-UBP"
+  },
+  {
+    "id": 9,
+    "name": "UNIVERSIDAD CAECE",
+    "code": "AR-CAECE"
+  },
+  {
+    "id": 10,
+    "name": "UNIVERSIDAD CATÓLICA ARGENTINA",
+    "code": "AR-UCA"
+  },
+  {
+    "id": 11,
+    "name": "UNIVERSIDAD CATÓLICA DE CÓRDOBA",
+    "code": "AR-UCC"
+  },
+  {
+    "id": 12,
+    "name": "UNIVERSIDAD CATÓLICA DE CUYO",
+    "code": "AR-UCCUYO"
+  },
+  {
+    "id": 13,
+    "name": "UNIVERSIDAD CATÓLICA DE LA PLATA",
+    "code": "AR-UCALP"
+  },
+  {
+    "id": 14,
+    "name": "UNIVERSIDAD CATÓLICA DE LAS MISIONES",
+    "code": "AR-UCAMI"
+  },
+  {
+    "id": 15,
+    "name": "UNIVERSIDAD CATÓLICA DE SANTA FE",
+    "code": "AR-UCSF"
+  },
+  {
+    "id": 16,
+    "name": "UNIVERSIDAD CATÓLICA DE SANTIAGO DEL ESTERO",
+    "code": "AR-UCSE"
+  },
+  {
+    "id": 17,
+    "name": "UNIVERSIDAD CATÓLICA DEL SALTA",
+    "code": "AR-UCASAL"
+  },
+  {
+    "id": 18,
+    "name": "UNIVERSIDAD CHAMPAGNAT",
+    "code": "AR-UCH"
+  },
+  {
+    "id": 19,
+    "name": "UNIVERSIDAD DE BELGRANO",
+    "code": "AR-UB"
+  },
+  {
+    "id": 20,
+    "name": "UNIVERSIDAD DE BUENOS AIRES",
+    "code": "AR-UBA"
+  },
+  {
+    "id": 21,
+    "name": "UNIVERSIDAD DE CIENCIAS EMPRESARIALES Y SOCIALES",
+    "code": "AR-UCES"
+  },
+  {
+    "id": 22,
+    "name": "UNIVERSIDAD DE CONCEPCIÓN DEL URUGUAY",
+    "code": "AR-UCU"
+  },
+  {
+    "id": 23,
+    "name": "UNIVERSIDAD DE CONGRESO",
+    "code": "AR-UCONGR"
+  },
+  {
+    "id": 24,
+    "name": "UNIVERSIDAD DE FLORES",
+    "code": "AR-UFLO"
+  },
+  {
+    "id": 25,
+    "name": "UNIVERSIDAD DE GENERAL SARMIENTO",
+    "code": "AR-UNGS"
+  },
+  {
+    "id": 26,
+    "name": "UNIVERSIDAD DE LA CUENCA DEL PLATA",
+    "code": "AR-UCP"
+  },
+  {
+    "id": 27,
+    "name": "UNIVERSIDAD DE LA DEFENSA NACIONAL",
+    "code": "AR-UNDEF"
+  },
+  {
+    "id": 28,
+    "name": "UNIVERSIDAD DE LA MARINA MERCANTE",
+    "code": "AR-UDEMM"
+  },
+  {
+    "id": 29,
+    "name": "UNIVERSIDAD DE LA PLATA",
+    "code": "AR-UNLP"
+  },
+  {
+    "id": 30,
+    "name": "UNIVERSIDAD DE LA PUNTA",
+    "code": "AR-ULP"
+  },
+  {
+    "id": 31,
+    "name": "UNIVERSIDAD DE MENDOZA",
+    "code": "AR-UM"
+  },
+  {
+    "id": 32,
+    "name": "UNIVERSIDAD DE MORÓN",
+    "code": "AR-MORON"
+  },
+  {
+    "id": 33,
+    "name": "UNIVERSIDAD DE PALERMO",
+    "code": "AR-PALERMO"
+  },
+  {
+    "id": 34,
+    "name": "UNIVERSIDAD DE SAN ISIDRO \"DR. PLÁCIDO MARÍN\"",
+    "code": "AR-USI"
+  },
+  {
+    "id": 35,
+    "name": "UNIVERSIDAD DE SAN PABLO - T",
+    "code": "AR-USPT"
+  },
+  {
+    "id": 36,
+    "name": "UNIVERSIDAD DEL ACONCAGUA",
+    "code": "AR-UDA"
+  },
+  {
+    "id": 37,
+    "name": "UNIVERSIDAD DEL CEMA",
+    "code": "AR-UCEMA"
+  },
+  {
+    "id": 38,
+    "name": "UNIVERSIDAD DEL CENTRO EDUCATIVO LATINOAMERICANO",
+    "code": "AR-UCEL"
+  },
+  {
+    "id": 39,
+    "name": "UNIVERSIDAD DEL CINE",
+    "code": "AR-UCINE"
+  },
+  {
+    "id": 40,
+    "name": "UNIVERSIDAD DEL ESTE",
+    "code": "AR-UDE"
+  },
+  {
+    "id": 41,
+    "name": "UNIVERSIDAD DEL MUSEO SOCIAL ARGENTINO",
+    "code": "AR-UMSA"
+  },
+  {
+    "id": 42,
+    "name": "UNIVERSIDAD DEL NORTE SANTO TOMÁS DE AQUINO",
+    "code": "AR-UNSTA"
+  },
+  {
+    "id": 43,
+    "name": "UNIVERSIDAD DEL SALVADOR",
+    "code": "AR-USAL"
+  },
+  {
+    "id": 44,
+    "name": "UNIVERSIDAD EMPRESARIAL SIGLO 21",
+    "code": "AR-UES21"
+  },
+  {
+    "id": 45,
+    "name": "UNIVERSIDAD FASTA",
+    "code": "AR-UFASTA"
+  },
+  {
+    "id": 46,
+    "name": "UNIVERSIDAD FAVALORO",
+    "code": "AR-FVLR"
+  },
+  {
+    "id": 47,
+    "name": "UNIVERSIDAD GASTÓN DACHARY",
+    "code": "AR-UGD"
+  },
+  {
+    "id": 48,
+    "name": "UNIVERSIDAD ISALUD",
+    "code": "AR-ISALUD"
+  },
+  {
+    "id": 49,
+    "name": "UNIVERSIDAD JUAN AGUSTÍN MAZA",
+    "code": "AR-UMAZA"
+  },
+  {
+    "id": 50,
+    "name": "UNIVERSIDAD MAIMONIDES",
+    "code": "AR-MMNDES"
+  },
+  {
+    "id": 51,
+    "name": "UNIVERSIDAD NACIONAL A. GUILLERMO BROWN",
+    "code": "AR-UNAB"
+  },
+  {
+    "id": 52,
+    "name": "UNIVERSIDAD NACIONAL ALTO URUGUAY",
+    "code": "AR-UNAU"
+  },
+  {
+    "id": 53,
+    "name": "UNIVERSIDAD NACIONAL ARTURO JAURECHE",
+    "code": "AR-UNAJ"
+  },
+  {
+    "id": 54,
+    "name": "UNIVERSIDAD NACIONAL AVELLANEDA",
+    "code": "AR-UNDAV"
+  },
+  {
+    "id": 55,
+    "name": "UNIVERSIDAD NACIONAL CATAMARCA",
+    "code": "AR-UNCA"
+  },
+  {
+    "id": 56,
+    "name": "UNIVERSIDAD NACIONAL DE CHILECITO",
+    "code": "AR-UNDEC"
+  },
+  {
+    "id": 57,
+    "name": "UNIVERSIDAD NACIONAL DE COMECHINGONES",
+    "code": "AR-UNLC"
+  },
+  {
+    "id": 58,
+    "name": "UNIVERSIDAD NACIONAL DE CÓRDOBA",
+    "code": "AR-UNC"
+  },
+  {
+    "id": 59,
+    "name": "UNIVERSIDAD NACIONAL DE CUYO",
+    "code": "AR-UNCU"
+  },
+  {
+    "id": 60,
+    "name": "UNIVERSIDAD NACIONAL DE ENTRE RIOS",
+    "code": "AR-UNER"
+  },
+  {
+    "id": 61,
+    "name": "UNIVERSIDAD NACIONAL DE FORMOSA",
+    "code": "AR-UNF"
+  },
+  {
+    "id": 62,
+    "name": "UNIVERSIDAD NACIONAL DE JOSÉ C. PAZ",
+    "code": "AR-UNPAZ"
+  },
+  {
+    "id": 63,
+    "name": "UNIVERSIDAD NACIONAL DE JUJUY",
+    "code": "AR-UNJU"
+  },
+  {
+    "id": 64,
+    "name": "UNIVERSIDAD NACIONAL DE LA MATANZA",
+    "code": "AR-UNLAM"
+  },
+  {
+    "id": 65,
+    "name": "UNIVERSIDAD NACIONAL DE LA PAMPA",
+    "code": "AR-UNLPAM"
+  },
+  {
+    "id": 66,
+    "name": "UNIVERSIDAD NACIONAL DE LA PATAGONIA AUSTRAL",
+    "code": "AR-UNPA"
+  },
+  {
+    "id": 67,
+    "name": "UNIVERSIDAD NACIONAL DE LA PATAGONIA SAN JUAN BOSCO",
+    "code": "AR-UNP"
+  },
+  {
+    "id": 68,
+    "name": "UNIVERSIDAD NACIONAL DE LA RIOJA",
+    "code": "AR-UNLAR"
+  },
+  {
+    "id": 69,
+    "name": "UNIVERSIDAD NACIONAL DE LANUS",
+    "code": "AR-UNLA"
+  },
+  {
+    "id": 70,
+    "name": "UNIVERSIDAD NACIONAL DE LAS ARTES",
+    "code": "AR-UNA"
+  },
+  {
+    "id": 71,
+    "name": "UNIVERSIDAD NACIONAL DE LOMAS DE ZAMORA",
+    "code": "AR-UNLZ"
+  },
+  {
+    "id": 72,
+    "name": "UNIVERSIDAD NACIONAL DE LUJAN",
+    "code": "AR-UNLU"
+  },
+  {
+    "id": 73,
+    "name": "UNIVERSIDAD NACIONAL DE MAR DEL PLATA",
+    "code": "AR-MDP"
+  },
+  {
+    "id": 74,
+    "name": "UNIVERSIDAD NACIONAL DE MISIONES",
+    "code": "AR-UNAM"
+  },
+  {
+    "id": 75,
+    "name": "UNIVERSIDAD NACIONAL DE MORENO",
+    "code": "AR-UNM"
+  },
+  {
+    "id": 76,
+    "name": "UNIVERSIDAD NACIONAL DE QUILMES",
+    "code": "AR-UNQ"
+  },
+  {
+    "id": 77,
+    "name": "UNIVERSIDAD NACIONAL DE RAFAELA",
+    "code": "AR-UNRA"
+  },
+  {
+    "id": 78,
+    "name": "UNIVERSIDAD NACIONAL DE RIO CUARTO",
+    "code": "AR-UNRC"
+  },
+  {
+    "id": 79,
+    "name": "UNIVERSIDAD NACIONAL DE RÍO CUARTO",
+    "code": "AR-UNRC"
+  },
+  {
+    "id": 80,
+    "name": "UNIVERSIDAD NACIONAL DE RIO NEGRO",
+    "code": "AR-UNRN"
+  },
+  {
+    "id": 81,
+    "name": "UNIVERSIDAD NACIONAL DE ROSARIO",
+    "code": "AR-UNR"
+  },
+  {
+    "id": 82,
+    "name": "UNIVERSIDAD NACIONAL DE SALTA",
+    "code": "AR-UNSA"
+  },
+  {
+    "id": 83,
+    "name": "UNIVERSIDAD NACIONAL DE SAN ANTONIO DE ARECO",
+    "code": "AR-UNSADA"
+  },
+  {
+    "id": 84,
+    "name": "UNIVERSIDAD NACIONAL DE SAN JUAN",
+    "code": "AR-UNSJ"
+  },
+  {
+    "id": 85,
+    "name": "UNIVERSIDAD NACIONAL DE SAN LUIS",
+    "code": "AR-UNSL"
+  },
+  {
+    "id": 86,
+    "name": "UNIVERSIDAD NACIONAL DE SAN MARTIN",
+    "code": "AR-UNSAM"
+  },
+  {
+    "id": 87,
+    "name": "UNIVERSIDAD NACIONAL DE SANTIAGO DEL ESTERO",
+    "code": "AR-UNSE"
+  },
+  {
+    "id": 88,
+    "name": "UNIVERSIDAD NACIONAL DE TIERRA DEL FUEGO",
+    "code": "AR-UNTDF"
+  },
+  {
+    "id": 89,
+    "name": "UNIVERSIDAD NACIONAL DE TRES DE FEBRERO",
+    "code": "AR-UNTREF"
+  },
+  {
+    "id": 90,
+    "name": "UNIVERSIDAD NACIONAL DE TUCUMAN",
+    "code": "AR-UNT"
+  },
+  {
+    "id": 91,
+    "name": "UNIVERSIDAD NACIONAL DE VILLA MARÍA",
+    "code": "AR-UNVM"
+  },
+  {
+    "id": 92,
+    "name": "UNIVERSIDAD NACIONAL DE VILLA MERCEDES",
+    "code": "AR-UNVIME"
+  },
+  {
+    "id": 93,
+    "name": "UNIVERSIDAD NACIONAL DEL CENTRO DE LA PROVINCIA DE BUENOS AIRES",
+    "code": "AR-UNICEN"
+  },
+  {
+    "id": 94,
+    "name": "UNIVERSIDAD NACIONAL DEL CHACO AUSTRAL",
+    "code": "AR-UNCAUS"
+  },
+  {
+    "id": 95,
+    "name": "UNIVERSIDAD NACIONAL DEL COMAHUE",
+    "code": "AR-UNCOMA"
+  },
+  {
+    "id": 96,
+    "name": "UNIVERSIDAD NACIONAL DEL LITORAL",
+    "code": "AR-UNL"
+  },
+  {
+    "id": 97,
+    "name": "UNIVERSIDAD NACIONAL DEL NORDESTE",
+    "code": "AR-UNNE"
+  },
+  {
+    "id": 98,
+    "name": "UNIVERSIDAD NACIONAL DEL NOROESTE DE LA PROVINCIA DE BUENOS AIRES",
+    "code": "AR-UNNOBA"
+  },
+  {
+    "id": 99,
+    "name": "UNIVERSIDAD NACIONAL DEL OESTE",
+    "code": "AR-UNO"
+  },
+  {
+    "id": 100,
+    "name": "UNIVERSIDAD NACIONAL DEL SUR",
+    "code": "AR-UNS"
+  },
+  {
+    "id": 101,
+    "name": "UNIVERSIDAD NACIONAL HURLINGHAM",
+    "code": "AR-UNAHUR"
+  },
+  {
+    "id": 102,
+    "name": "UNIVERSIDAD NACIONAL RAÚL SCALABRINI ORTIZ",
+    "code": "AR-UNSO"
+  },
+  {
+    "id": 103,
+    "name": "UNIVERSIDAD NOTARIAL ARGENTINA",
+    "code": "AR-UNTRL"
+  },
+  {
+    "id": 104,
+    "name": "UNIVERSIDAD PEDAGÓGICA NACIONAL",
+    "code": "AR-UNIPE"
+  },
+  {
+    "id": 105,
+    "name": "UNIVERSIDAD PROVINCIAL DE CÓRDOBA",
+    "code": "AR-UPC"
+  },
+  {
+    "id": 106,
+    "name": "UNIVERSIDAD PROVINCIAL DE EZEIZA",
+    "code": "AR-UPE"
+  },
+  {
+    "id": 107,
+    "name": "UNIVERSIDAD PROVINCIAL DEL SUDOESTE",
+    "code": "AR-UPSO"
+  },
+  {
+    "id": 108,
+    "name": "UNIVERSIDAD SALESIANA ARGENTINA",
+    "code": "AR-UNISAL"
+  },
+  {
+    "id": 109,
+    "name": "UNIVERSIDAD SAN ANDRÉS",
+    "code": "AR-UDESA"
+  },
+  {
+    "id": 110,
+    "name": "UNIVERSIDAD TECNOLÓGICA NACIONAL",
+    "code": "AR-UTN"
+  },
+  {
+    "id": 111,
+    "name": "UNIVERSIDAD TORCUATO DI TELLA",
+    "code": "AR-UTDT"
+  }
+]
